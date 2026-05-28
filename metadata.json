@@ -1,0 +1,6 @@
+{
+  "name": "رعب منتصف الليل",
+  "description": "رعب منتصف الليل - منصة تفاعلية وعشاق القصص والرعب للكاتب علي شحاته مع بوت تفاعلي ذكي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
